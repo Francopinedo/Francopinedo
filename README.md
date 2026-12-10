@@ -9,7 +9,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-9BE8C8?style=for-the-badge&logo=vercel&logoColor=0B1210)](https://PORTFOLIOPENDIENTE)
+[![Portfolio](https://img.shields.io/badge/Portfolio-9BE8C8?style=for-the-badge&logo=vercel&logoColor=0B1210)](https://francopinedo.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/francopinedo23)
 [![Email](https://img.shields.io/badge/Email-0B1210?style=for-the-badge&logo=gmail&logoColor=9BE8C8)](mailto:francopinedo.dev@gmail.com)
 
@@ -125,14 +125,14 @@ Incluye healthchecks, backups programados en almacenamiento S3-compatible y hard
 
 ## 📌 Proyectos destacados
 
-> Mis proyectos de trabajo son privados. Estos repositorios públicos muestran cómo escribo y organizo código:
+> Mis proyectos empresariales son privados. Estos repositorios públicos muestran cómo diseño, estructuro y despliego aplicaciones reales:
 
-<!-- Cuando tengas repos públicos, reemplazá Francopinedo y los nombres. Si no querés este bloque, borralo y fijá (pin) tus repos en el perfil. -->
-<div align="center">
-
-[![laravel-api-starter](https://github-readme-stats.vercel.app/api/pin/?username=Francopinedo&repo=laravel-api-starter&theme=transparent&title_color=9BE8C8&icon_color=9BE8C8&text_color=C9D1D9&bg_color=0B1210&border_color=1F3A30)](https://github.com/Francopinedo/laravel-api-starter)
-
-</div>
+| Proyecto | Stack | Enlaces |
+|---|---|---|
+| **Portfolio Web · Cervo Studio** | React 19, Vite, Tailwind v4, GSAP, WebGL | [Demo en vivo](https://francopinedo.github.io) · [Repo](https://github.com/Francopinedo/Francopinedo.github.io) |
+| **Ushuaia Bike Rental** | Next.js 16, React 19, TypeScript, MongoDB, Mercado Pago, next-intl | [Demo visual](https://francopinedo.github.io/UshuaiaBikeRental/) · [Repo](https://github.com/Francopinedo/UshuaiaBikeRental) |
+| **MyNewItinerary** | React 18, Redux Toolkit, Tailwind CSS, DaisyUI, Vite | [Demo en vivo](https://francopinedo.github.io/MyNewItinerary/) · [Repo](https://github.com/Francopinedo/MyNewItinerary) |
+| **Lotería Nacional (API)** | JavaScript, HTML5, CSS3, REST API | [Demo en vivo](https://francopinedo.github.io/loteria/) · [Repo](https://github.com/Francopinedo/loteria) |
 
 ---
 
@@ -144,9 +144,6 @@ Incluye healthchecks, backups programados en almacenamiento S3-compatible y hard
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Francopinedo&layout=compact&langs_count=8&theme=transparent&title_color=9BE8C8&text_color=C9D1D9&bg_color=0B1210&border_color=1F3A30" alt="Lenguajes"/>
 
 <img src="https://streak-stats.demolab.com?user=Francopinedo&theme=dark&background=0B1210&ring=9BE8C8&fire=9BE8C8&currStreakLabel=9BE8C8&sideLabels=C9D1D9&dates=8B949E&stroke=1F3A30&border=1F3A30" alt="Racha"/>
-
-<!-- OPCIONAL: serpiente de contribuciones (requiere el workflow snake.yml de este kit) -->
-<img src="https://raw.githubusercontent.com/Francopinedo/Francopinedo/output/github-snake-dark.svg" alt="Contribuciones" width="100%"/>
 
 </div>
 
@@ -173,7 +170,7 @@ Architecting and developing an enterprise platform at **TaskControl** (Laravel 1
 PHPUnit · Laravel Dusk + Selenium (cross-browser) · PHPStan/Larastan · Psalm · SonarQube with Quality Gates · OWASP ZAP (DAST) · Ubuntu hardening (UFW, Fail2ban, AIDE, auditd).
 
 ### Contact
-[LinkedIn](https://linkedin.com/in/francopinedo23) · [francopinedo.dev@gmail.com](mailto:francopinedo.dev@gmail.com) · [Portfolio](https://PORTFOLIOPENDIENTE)
+[LinkedIn](https://linkedin.com/in/francopinedo23) · [francopinedo.dev@gmail.com](mailto:francopinedo.dev@gmail.com) · [Portfolio](https://francopinedo.github.io)
 
 </details>
 
