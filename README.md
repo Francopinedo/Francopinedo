@@ -131,6 +131,7 @@ Incluye healthchecks, backups programados en almacenamiento S3-compatible y hard
 |---|---|---|
 | **Portfolio Web · Cervo Studio** | React 19, Vite, Tailwind v4, GSAP, WebGL | [Demo en vivo](https://francopinedo.github.io) · [Repo](https://github.com/Francopinedo/Francopinedo.github.io) |
 | **Ushuaia Bike Rental** | Next.js 16, React 19, TypeScript, MongoDB, Mercado Pago, next-intl | [Demo visual](https://francopinedo.github.io/UshuaiaBikeRental/) · [Repo](https://github.com/Francopinedo/UshuaiaBikeRental) |
+| **Miga & Grano · Menú QR** | Next.js 16, React 19, TypeScript, Prisma, SQLite, NextAuth | [Demo visual](https://francopinedo.github.io/CartaBar/) · [Repo](https://github.com/Francopinedo/CartaBar) |
 | **MyNewItinerary** | React 18, Redux Toolkit, Tailwind CSS, DaisyUI, Vite | [Demo en vivo](https://francopinedo.github.io/MyNewItinerary/) · [Repo](https://github.com/Francopinedo/MyNewItinerary) |
 | **Lotería Nacional (API)** | JavaScript, HTML5, CSS3, REST API | [Demo en vivo](https://francopinedo.github.io/loteria/) · [Repo](https://github.com/Francopinedo/loteria) |
 
